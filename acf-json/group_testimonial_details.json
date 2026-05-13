@@ -1,0 +1,44 @@
+[
+    {
+        "key": "group_testimonial_details",
+        "title": "Testimonial Details",
+        "fields": [
+            {
+                "key": "field_test_location",
+                "label": "Author Location",
+                "name": "author_location",
+                "type": "text",
+                "instructions": "E.g. USA, California",
+                "required": 0
+            },
+            {
+                "key": "field_test_rating",
+                "label": "Rating",
+                "name": "rating",
+                "type": "number",
+                "instructions": "Enter a number from 1 to 5",
+                "default_value": 5,
+                "min": 1,
+                "max": 5,
+                "required": 1
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "testimonial"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "seamless",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": "",
+        "active": true,
+        "description": ""
+    }
+]

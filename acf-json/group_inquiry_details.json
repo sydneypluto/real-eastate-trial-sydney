@@ -1,0 +1,101 @@
+{
+    "key": "group_inquiry_details",
+    "title": "Inquiry Details",
+    "fields": [
+        {
+            "key": "field_inq_first_name",
+            "label": "First Name",
+            "name": "first_name",
+            "type": "text",
+            "wrapper": {"width": "50"}
+        },
+        {
+            "key": "field_inq_last_name",
+            "label": "Last Name",
+            "name": "last_name",
+            "type": "text",
+            "wrapper": {"width": "50"}
+        },
+        {
+            "key": "field_inq_email",
+            "label": "Email",
+            "name": "email",
+            "type": "email",
+            "wrapper": {"width": "50"}
+        },
+        {
+            "key": "field_inq_phone",
+            "label": "Phone",
+            "name": "phone",
+            "type": "text",
+            "wrapper": {"width": "50"}
+        },
+        {
+            "key": "field_inq_location",
+            "label": "Preferred Location",
+            "name": "preferred_location",
+            "type": "text",
+            "wrapper": {"width": "25"}
+        },
+        {
+            "key": "field_inq_type",
+            "label": "Property Type",
+            "name": "property_type",
+            "type": "text",
+            "wrapper": {"width": "25"}
+        },
+        {
+            "key": "field_inq_baths",
+            "label": "No. of Bathrooms",
+            "name": "no_of_bathrooms",
+            "type": "text",
+            "wrapper": {"width": "25"}
+        },
+        {
+            "key": "field_inq_beds",
+            "label": "No. of Bedrooms",
+            "name": "no_of_bedrooms",
+            "type": "text",
+            "wrapper": {"width": "25"}
+        },
+        {
+            "key": "field_inq_budget",
+            "label": "Budget",
+            "name": "budget",
+            "type": "text",
+            "wrapper": {"width": "50"}
+        },
+        {
+            "key": "field_inq_method",
+            "label": "Preferred Contact Method",
+            "name": "preferred_contact_method",
+            "type": "text",
+            "wrapper": {"width": "50"}
+        },
+        {
+            "key": "field_inq_message",
+            "label": "Message",
+            "name": "message",
+            "type": "textarea"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "inquiry"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1715600000
+}

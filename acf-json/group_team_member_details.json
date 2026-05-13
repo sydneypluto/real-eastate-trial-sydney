@@ -1,0 +1,40 @@
+[
+    {
+        "key": "group_team_member_details",
+        "title": "Team Member Details",
+        "fields": [
+            {
+                "key": "field_tm_role",
+                "label": "Role / Position",
+                "name": "role",
+                "type": "text",
+                "instructions": "Enter the job title (e.g., Founder, Chief Real Estate Officer)",
+                "required": 1
+            },
+            {
+                "key": "field_tm_twitter",
+                "label": "Twitter URL",
+                "name": "twitter_link",
+                "type": "url",
+                "required": 0
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "team_member"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "seamless",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": "",
+        "active": true,
+        "description": ""
+    }
+]

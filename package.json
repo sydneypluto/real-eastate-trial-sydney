@@ -1,0 +1,20 @@
+{
+  "name": "estatein-theme",
+  "version": "1.0.0",
+  "description": "Custom WordPress Theme for Estatein (Growmodo Trial)",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npx tailwindcss -i ./assets/css/input.css -o ./style.css --watch",
+    "build": "npx tailwindcss -i ./assets/css/input.css -o ./style.css --minify"
+  },
+  "keywords": [
+    "wordpress",
+    "theme",
+    "tailwind"
+  ],
+  "author": "Sydney Chikanya",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^3.4.3"
+  }
+}
